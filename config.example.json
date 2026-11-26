@@ -1,0 +1,18 @@
+{
+  "telegram": {
+    "enabled": true,
+    "token": "ВСТАВЬТЕ_ТОКЕН_ОТ_BOTFATHER",
+    "dispatch_chat_id": 0,
+    "drivers_chat_id": 0,
+    "admin_user_id": 0
+  },
+  "max": {
+    "enabled": false,
+    "token": "ВСТАВЬТЕ_ТОКЕН_БОТА_MAX",
+    "api_url": "https://platform-api.max.ru",
+    "ca_file": "certs",
+    "dispatch_chat_id": 0,
+    "drivers_chat_id": 0,
+    "admin_user_id": 0
+  }
+}
