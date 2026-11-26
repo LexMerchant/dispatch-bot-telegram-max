@@ -1,0 +1,22 @@
+# Настройки с токенами — не выкладывать
+config.json
+
+# База заявок с телефонами клиентов
+*.db
+*.db-journal
+
+# Сертификаты скачиваются отдельно
+certs/*
+!certs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Система / редактор
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
